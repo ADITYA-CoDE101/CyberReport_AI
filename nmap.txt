@@ -1,0 +1,54 @@
+Nmap scan report for kccitm.edu.in (148.72.90.89)
+Host is up (0.096s latency).
+rDNS record for 148.72.90.89: 89.90.72.148.host.secureserver.net
+Not shown: 995 filtered tcp ports (no-response)
+PORT     STATE SERVICE        VERSION
+21/tcp   open  ftp            Microsoft ftpd
+| ftp-syst: 
+|_  SYST: Windows_NT
+|_ssl-date: 2026-03-17T16:22:49+00:00; 0s from scanner time.
+| ssl-cert: Subject: commonName=*.shr.prod.sin2.secureserver.net
+| Subject Alternative Name: DNS:*.shr.prod.sin2.secureserver.net, DNS:shr.prod.sin2.secureserver.net
+| Not valid before: 2025-03-06T06:09:24
+|_Not valid after:  2026-04-07T06:09:24
+80/tcp   open  http           Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-title: Did not follow redirect to https://www.kccitm.edu.in/
+| http-server-header: 
+|   Microsoft-HTTPAPI/2.0
+|_  Microsoft-IIS/10.0
+|_http-cors: GET POST PUT DELETE OPTIONS
+443/tcp  open  https?
+| ssl-cert: Subject: commonName=www.kccitm.edu.in
+| Subject Alternative Name: DNS:www.kccitm.edu.in, DNS:kccitm.edu.in
+| Not valid before: 2025-10-09T12:05:58
+|_Not valid after:  2026-10-13T11:55:03
+990/tcp  open  ssl/ftp        Microsoft ftpd
+| ssl-cert: Subject: commonName=*.shr.prod.sin2.secureserver.net
+| Subject Alternative Name: DNS:*.shr.prod.sin2.secureserver.net, DNS:shr.prod.sin2.secureserver.net
+| Not valid before: 2025-03-06T06:09:24
+|_Not valid after:  2026-04-07T06:09:24
+|_ssl-date: 2026-03-17T16:22:48+00:00; 0s from scanner time.
+8443/tcp open  ssl/https-alt?
+| tls-alpn: 
+|   h2
+|_  http/1.1
+|_ssl-date: 2026-03-17T16:22:48+00:00; 0s from scanner time.
+| ssl-cert: Subject: commonName=*.shr.prod.sin2.secureserver.net
+| Subject Alternative Name: DNS:*.shr.prod.sin2.secureserver.net, DNS:shr.prod.sin2.secureserver.net
+| Not valid before: 2025-03-06T06:09:24
+|_Not valid after:  2026-04-07T06:09:24
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+OS fingerprint not ideal because: Missing a closed TCP port so results incomplete
+No OS matches for host
+Network Distance: 4 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+TRACEROUTE (using port 80/tcp)
+HOP RTT       ADDRESS
+1   106.57 ms 10.52.103.2
+2   ...
+3   138.24 ms 192.168.116.3
+4   138.01 ms 89.90.72.148.host.secureserver.net (148.72.90.89)
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 92.34 seconds
